@@ -1,0 +1,2027 @@
+[
+ {
+  "stream_id": 90136,
+  "name": "USA: NFL Network HD",
+  "epg": "nflnetwork.us",
+  "source": "us2",
+  "source_id": "NFL.Network.HD.us2",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313576,
+  "name": "USA: NFL Now",
+  "epg": "nflnetwork.us",
+  "source": "us2",
+  "source_id": "NFL.Network.HD.us2",
+  "group": "nfl",
+  "note": "shares NFL Network epg id nflnetwork.us"
+ },
+ {
+  "stream_id": 70434,
+  "name": "USA: NFL RedZone",
+  "epg": "nflredzone.us",
+  "source": "us2",
+  "source_id": "NFL.RedZone.HD.us2",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 122066,
+  "name": "Ca: NFL Network HD",
+  "epg": "nflnetworkcanada.ca",
+  "source": "ca2",
+  "source_id": "NFL.Network.ALT.-.Canadian.Feed.HD.ca2",
+  "group": "nfl",
+  "note": "Canadian NFL Network"
+ },
+ {
+  "stream_id": 154015,
+  "name": "USA: CBS 10 (WTSP) TAMPA",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTSP-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 91173,
+  "name": "Usa: CBS 2 (KCBS) Los Angeles",
+  "epg": "cbs2kcbs.us",
+  "source": "locals",
+  "source_id": "KCBS-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 287494,
+  "name": "USA: CBS 2 (WBBM) Chicago",
+  "epg": "cbs2wbbm.us",
+  "source": "locals",
+  "source_id": "WBBM-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 108643,
+  "name": "Usa: CBS 62 (WWJ) Detroit",
+  "epg": "cbs62wwj.us",
+  "source": "locals",
+  "source_id": "WWJ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313554,
+  "name": "USA: CBS Atlanta",
+  "epg": "cbs46wgcl.us",
+  "source": "locals",
+  "source_id": "WUPA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313553,
+  "name": "USA: CBS Baltimore",
+  "epg": "cbs13wjz.us",
+  "source": "locals",
+  "source_id": "WJZ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313452,
+  "name": "USA: CBS (WSBK) Boston",
+  "epg": "cbs4wbz.us",
+  "source": "locals",
+  "source_id": "WBZ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313552,
+  "name": "USA: CBS Charlotte",
+  "epg": "cbs3wbtv.us",
+  "source": "locals",
+  "source_id": "WBTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313551,
+  "name": "USA: CBS Cleveland",
+  "epg": "cbs19woio.us",
+  "source": "locals",
+  "source_id": "WOIO-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313549,
+  "name": "USA: CBS Columbus",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WBNS-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313470,
+  "name": "USA: CBS 11 (KTVT) Dallas",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTVT-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313539,
+  "name": "USA: CBS Denver",
+  "epg": "cbs4kcnc.us",
+  "source": "locals",
+  "source_id": "KCNC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313540,
+  "name": "USA: CBS Greensboro",
+  "epg": "cbs2wfmy.us",
+  "source": "locals",
+  "source_id": "WFMY-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313550,
+  "name": "USA: CBS Hartford",
+  "epg": "cbs3wfsb.us",
+  "source": "locals",
+  "source_id": "WFSB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313548,
+  "name": "USA: CBS Houston",
+  "epg": "cbs11khou.us",
+  "source": "locals",
+  "source_id": "KHOU-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313547,
+  "name": "USA: CBS Jacksonville",
+  "epg": "cbs47wjax.us",
+  "source": "locals",
+  "source_id": "WJAX-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313546,
+  "name": "USA: CBS Kansas City",
+  "epg": "cbs5kctv.us",
+  "source": "locals",
+  "source_id": "KCTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313541,
+  "name": "USA: CBS Miami",
+  "epg": "cbs4wfor.us",
+  "source": "locals",
+  "source_id": "WFOR-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313544,
+  "name": "USA: CBS Milwaukee",
+  "epg": "cbs58wdjt.us",
+  "source": "locals",
+  "source_id": "WDJT-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313545,
+  "name": "USA: CBS Minneapolis",
+  "epg": "cbs4wcco.us",
+  "source": "locals",
+  "source_id": "WCCO-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313543,
+  "name": "USA: Dove",
+  "epg": "cbs5wtvf.us",
+  "source": "locals",
+  "source_id": "WTVF-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313542,
+  "name": "USA: CBS 4 New Orleans",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WWL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313461,
+  "name": "USA: CBS (WCBS) New York",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WCBS-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313538,
+  "name": "USA: CBS Orlando",
+  "epg": "cbs6wkmg.us",
+  "source": "locals",
+  "source_id": "WKMG-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313465,
+  "name": "USA: CBS (KYW) Philadelphia",
+  "epg": "cbs3kyw.us",
+  "source": "locals",
+  "source_id": "KYW-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313537,
+  "name": "USA: CBS Phoenix",
+  "epg": "cbs5kpho.us",
+  "source": "locals",
+  "source_id": "KPHO-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313536,
+  "name": "USA: CBS Pittsburgh",
+  "epg": "cbs2kdka.us",
+  "source": "locals",
+  "source_id": "KDKA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313535,
+  "name": "USA: CBS Sacramento",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOVR-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313534,
+  "name": "USA: CBS San Antonio",
+  "epg": "cbs5kens.us",
+  "source": "locals",
+  "source_id": "KENS-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313440,
+  "name": "USA: CBS 8 (KFMB) San Diego",
+  "epg": "cbs8kfmb.us",
+  "source": "locals",
+  "source_id": "KFMB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313533,
+  "name": "USA: CBS San Francisco",
+  "epg": "cbs5kpix.us",
+  "source": "locals",
+  "source_id": "KPIX-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313532,
+  "name": "USA: CBS 7 (KIRO) Seattle",
+  "epg": "cbs7kiro.us",
+  "source": "locals",
+  "source_id": "KIRO-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313531,
+  "name": "USA: CBS 4 (KMOV) St. Louis",
+  "epg": "cbs4kmov.us",
+  "source": "locals",
+  "source_id": "KMOV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313456,
+  "name": "USA: CBS (WUSA) Washington",
+  "epg": "cbs9wusa.us",
+  "source": "locals",
+  "source_id": "WUSA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393268,
+  "name": "USA: CBS Austin",
+  "epg": "cbs42keye.us",
+  "source": "locals",
+  "source_id": "KEYE-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393275,
+  "name": "USA: CBS Buffalo",
+  "epg": "cbs4wivb.us",
+  "source": "locals",
+  "source_id": "WIVB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393249,
+  "name": "USA: CBS New Orlean",
+  "epg": "cbs4wwl.us",
+  "source": "locals",
+  "source_id": "WWL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393291,
+  "name": "USA: CBS Portland",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOIN-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393243,
+  "name": "USA: CBS Salt Lake City",
+  "epg": "cbs2kutv.us",
+  "source": "locals",
+  "source_id": "KUTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 314140,
+  "name": "USA: CBS 12 (WDEF) Chattanooga",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WDEF-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 756430,
+  "name": "USA: CBS HD",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WCBS-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 91184,
+  "name": "Usa: FOX 11 (KTTV) Los Angeles",
+  "epg": "fox11kttv.us",
+  "source": "locals",
+  "source_id": "KTTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179281,
+  "name": "USA: FOX 11 (WLUK) Green bay",
+  "epg": "fox11wluk.us",
+  "source": "locals",
+  "source_id": "WLUK-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 154017,
+  "name": "USA: FOX 13 (WTVT) Tampa",
+  "epg": "foxwtvt.us",
+  "source": "locals",
+  "source_id": "WTVT-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179291,
+  "name": "USA: FOX 17 (WZTV) Nashville",
+  "epg": "foxwztv.us",
+  "source": "locals",
+  "source_id": "WZTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 108644,
+  "name": "Usa: FOX 2 (WJBK) Detroit",
+  "epg": "foxwjbk.us",
+  "source": "locals",
+  "source_id": "WJBK-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 94749,
+  "name": "USA: FOX 32 (WFLD) Chicago",
+  "epg": "fox32wfld.us",
+  "source": "locals",
+  "source_id": "WFLD-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179295,
+  "name": "USA: FOX 35 (WOFL) Orlando",
+  "epg": "foxwofl.us",
+  "source": "locals",
+  "source_id": "WOFL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179293,
+  "name": "USA: FOX 5 NEW YORK",
+  "epg": "foxwnyw.us",
+  "source": "locals",
+  "source_id": "WNYW-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179290,
+  "name": "USA: FOX 9 (KMSP) Minneapolis",
+  "epg": "foxkmsp.us",
+  "source": "locals",
+  "source_id": "KMSP-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313587,
+  "name": "USA: FOX Atlanta",
+  "epg": "foxwaga.us",
+  "source": "locals",
+  "source_id": "WAGA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313604,
+  "name": "USA: FOX Austin",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTBC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313602,
+  "name": "USA: FOX Belmont",
+  "epg": "fox46wjzy.us",
+  "source": "locals",
+  "source_id": "WJZY-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313453,
+  "name": "USA: FOX Boston",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WFXT-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313601,
+  "name": "USA: FOX Cleveland",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WJW-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313471,
+  "name": "USA: FOX Dallas",
+  "epg": "foxkdfw.us",
+  "source": "locals",
+  "source_id": "KDFW-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313589,
+  "name": "USA: FOX Denver",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KDVR-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313599,
+  "name": "USA: FOX Hartford",
+  "epg": "fox61wtic.us",
+  "source": "locals",
+  "source_id": "WTIC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313598,
+  "name": "USA: FOX Houston",
+  "epg": "foxkriv.us",
+  "source": "locals",
+  "source_id": "KRIV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313597,
+  "name": "USA: FOX Indianapolis",
+  "epg": "fox59wxin.us",
+  "source": "locals",
+  "source_id": "WXIN-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313596,
+  "name": "USA: FOX Jacksonville",
+  "epg": "fox40wdbd.us",
+  "source": "locals",
+  "source_id": "WFOX-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313586,
+  "name": "USA: FOX Miami",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WSVN-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313585,
+  "name": "USA: FOX Milwaukee",
+  "epg": "foxwiti.us",
+  "source": "locals",
+  "source_id": "WITI-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313584,
+  "name": "USA: FOX New Orleans",
+  "epg": "foxwvue.us",
+  "source": "locals",
+  "source_id": "WVUE-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313583,
+  "name": "USA: FOX Gainesville",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WOGX-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313466,
+  "name": "USA: FOX Philadelphia",
+  "epg": "foxwtxf.us",
+  "source": "locals",
+  "source_id": "WTXF-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313582,
+  "name": "USA: FOX Phoenix",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSAZ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313581,
+  "name": "USA: FOX Sacramento",
+  "epg": "foxktxl.us",
+  "source": "locals",
+  "source_id": "KTXL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313441,
+  "name": "USA: FOX San Diego",
+  "epg": "foxkswb.us",
+  "source": "locals",
+  "source_id": "KSWB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313579,
+  "name": "USA: FOX San Francisco",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTVU-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313462,
+  "name": "USA: FOX (WDRB) Louisville",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WDRB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313457,
+  "name": "USA: FOX Washington",
+  "epg": "foxwttg.us",
+  "source": "locals",
+  "source_id": "WTTG-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 392989,
+  "name": "USA: FOX 29 (WUTV) Buffalo",
+  "epg": "fox29wutv.us",
+  "source": "locals",
+  "source_id": "WUTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393272,
+  "name": "USA: FOX Baltimore",
+  "epg": "foxwbff.us",
+  "source": "locals",
+  "source_id": "WBFF-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393304,
+  "name": "USA: FOX Columbus",
+  "epg": "fox54wxtx.us",
+  "source": "locals",
+  "source_id": "WSYX-DT3.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393290,
+  "name": "USA: FOX Pittsburgh",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WPGH-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393293,
+  "name": "USA: Fox Portland",
+  "epg": "fox23wpfo.us",
+  "source": "locals",
+  "source_id": "KPTV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393295,
+  "name": "USA: Fox Raleigh",
+  "epg": "fox50wraz.us",
+  "source": "locals",
+  "source_id": "WRAZ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393303,
+  "name": "USA: Fox 13 (KCPQ) Seattle",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KCPQ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313475,
+  "name": "USA: NBC",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WNBC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179454,
+  "name": "USA: NBC HD",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WNBC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 219781,
+  "name": "USA: NBC (KHQ) Spokane",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KHQ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179467,
+  "name": "USA: NBC 10 (WCAU) Philadelphia",
+  "epg": "nbc10wcau.us",
+  "source": "locals",
+  "source_id": "WCAU-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179431,
+  "name": "USA: NBC 11 (WBAL) Baltimore",
+  "epg": "nbcwbal.us",
+  "source": "locals",
+  "source_id": "WBAL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179430,
+  "name": "USA: NBC 11 (WXIA) Atlanta",
+  "epg": "nbcwxia.us",
+  "source": "locals",
+  "source_id": "WXIA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179433,
+  "name": "USA: NBC 2 (WGRZ) BUFFALO",
+  "epg": "nbc2wgrz.us",
+  "source": "locals",
+  "source_id": "WGRZ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179434,
+  "name": "USA: NBC 36 (WCNC) Charlotte",
+  "epg": "nbcwcnc.us",
+  "source": "locals",
+  "source_id": "WCNC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 294995,
+  "name": "USA: NBC 4 (KNBC) Los Angeles",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KNBC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 108645,
+  "name": "Usa: NBC 4 (WDIV) Detroit",
+  "epg": "nbcwdiv.us",
+  "source": "locals",
+  "source_id": "WDIV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179480,
+  "name": "USA: NBC 4 (WRC) Washington",
+  "epg": "nbc7witn.us",
+  "source": "locals",
+  "source_id": "WRC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 178190,
+  "name": "USA: NBC 5 (WMAQ) Chicago",
+  "epg": "nbc5wmaq.us",
+  "source": "locals",
+  "source_id": "WMAQ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 179464,
+  "name": "USA: NBC 6 (WDSU) New Orleans",
+  "epg": "nbcwdsu.us",
+  "source": "locals",
+  "source_id": "WDSU-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 122093,
+  "name": "USA: NBC 8 (WBTS) Boston",
+  "epg": "nbc10wbts.us",
+  "source": "locals",
+  "source_id": "WBTS-CD.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 154018,
+  "name": "USA: NBC 8 (WFLA) Tampa",
+  "epg": "nbcwfla.us",
+  "source": "locals",
+  "source_id": "WFLA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313487,
+  "name": "USA: NBC Cincinnati",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WLWT-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313480,
+  "name": "USA: NBC Cleveland",
+  "epg": "nbcwkyc.us",
+  "source": "locals",
+  "source_id": "WKYC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313488,
+  "name": "USA: NBC Denver",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KUSA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393269,
+  "name": "USA: NBC Austin",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KXAN-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393188,
+  "name": "USA: NBC Green Bay",
+  "epg": "nbc26wgba.us",
+  "source": "locals",
+  "source_id": "WGBA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393217,
+  "name": "USA: NBC Phoenix",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KPNX-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 393244,
+  "name": "USA: NBC Salt Lake City",
+  "epg": "nbc5ksl.us",
+  "source": "locals",
+  "source_id": "KSL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313481,
+  "name": "USA: NBC Houston",
+  "epg": "nbckprc.us",
+  "source": "locals",
+  "source_id": "KPRC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313490,
+  "name": "USA: NBC Indianapolis",
+  "epg": "nbc13wthr.us",
+  "source": "locals",
+  "source_id": "WTHR-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313491,
+  "name": "USA: NBC Jacksonville",
+  "epg": "nbcwtlv.us",
+  "source": "locals",
+  "source_id": "WTLV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313493,
+  "name": "USA: NBC Kansas City",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSHB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313482,
+  "name": "USA: NBC Miami",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTVJ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313494,
+  "name": "USA: NBC Milwaukee",
+  "epg": "nbcwtmj.us",
+  "source": "locals",
+  "source_id": "WTMJ-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313508,
+  "name": "USA: NBC Nashville",
+  "epg": "nbcwsmw.us",
+  "source": "locals",
+  "source_id": "WSMV-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313458,
+  "name": "USA: NBC New York",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WNBC-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313511,
+  "name": "USA: NBC Pittsburgh",
+  "epg": "nbcwpxi.us",
+  "source": "locals",
+  "source_id": "WPXI-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313512,
+  "name": "USA: NBC Portland",
+  "epg": "nbcwcsh.us",
+  "source": "locals",
+  "source_id": "KGW-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313513,
+  "name": "USA: NBC Raleigh",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WRAL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313483,
+  "name": "USA: NBC Sacramento",
+  "epg": "nbckcra.us",
+  "source": "locals",
+  "source_id": "KCRA-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313514,
+  "name": "USA: NBC Salt Lake",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSL-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313439,
+  "name": "USA: NBC San Diego HD",
+  "epg": "nbcknsd.us",
+  "source": "locals",
+  "source_id": "KNSD-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313515,
+  "name": "USA: NBC 5 (KING) Seattle",
+  "epg": "nbcking.us",
+  "source": "locals",
+  "source_id": "KING-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313516,
+  "name": "USA: NBC 5 (KSDK) St. Louis",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSDK-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 216112,
+  "name": "USA: NBC 3 (WRCB) Chattanooga",
+  "epg": "rootsportsnorthwest.us",
+  "source": "locals",
+  "source_id": "WRCB-DT.us_locals1",
+  "group": "nfl",
+  "note": ""
+ },
+ {
+  "stream_id": 313459,
+  "name": "USA: ABC 7 (WABC) New York",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WABC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 179044,
+  "name": "USA: ABC 7 (WWSB) Sarasota",
+  "epg": "abcwwsb.us",
+  "source": "locals",
+  "source_id": "WWSB-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 154020,
+  "name": "USA: ABC 28 (WFTS) Tampa",
+  "epg": "abc28wfts.us",
+  "source": "locals",
+  "source_id": "WFTS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 122090,
+  "name": "USA: ABC 5 (WCVB) Boston",
+  "epg": "abcwcvb.us",
+  "source": "locals",
+  "source_id": "WCVB-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 91183,
+  "name": "Usa: ABC 7 (KABC) Los Angeles",
+  "epg": "abc7kabctv.us",
+  "source": "locals",
+  "source_id": "KABC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 178191,
+  "name": "USA: ABC 7 (WLS) Chicago",
+  "epg": "abc7wlstv.us",
+  "source": "locals",
+  "source_id": "WLS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 108647,
+  "name": "Usa: ABC 7 (WXYZ) Detroit",
+  "epg": "abc7wxyz.us",
+  "source": "locals",
+  "source_id": "WXYZ-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313563,
+  "name": "USA: ABC 2 (WMAR) Baltimore",
+  "epg": "abcwmar.us",
+  "source": "locals",
+  "source_id": "WMAR-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313474,
+  "name": "USA: ABC 8 (WFAA) Dallas",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WFAA-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313520,
+  "name": "USA: ABC 11 (WTVD) Raleigh/Durham",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTVD-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313522,
+  "name": "USA: ABC 30 (KFSN) Fresno/Visalia",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KFSN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313521,
+  "name": "USA: ABC 13 (KTRK) Houston",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTRK-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313484,
+  "name": "USA: ABC 9 (KMBC) Kansas City",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KMBC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313566,
+  "name": "USA: ABC 12 (WISN) Milwaukee",
+  "epg": "abcwisn.us",
+  "source": "locals",
+  "source_id": "WISN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313558,
+  "name": "USA: ABC 2 (WKRN) Nashville",
+  "epg": "abcwkrn.us",
+  "source": "locals",
+  "source_id": "WKRN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313562,
+  "name": "USA: ABC 15 (KNXV) Phoenix",
+  "epg": "abcknvx.us",
+  "source": "locals",
+  "source_id": "KNXV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313527,
+  "name": "USA: ABC 4 (WTAE) Pittsburgh",
+  "epg": "abcwtae.us",
+  "source": "locals",
+  "source_id": "WTAE-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313565,
+  "name": "USA: ABC 12 (KSAT) San Antonio",
+  "epg": "abcksat.us",
+  "source": "locals",
+  "source_id": "KSAT-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 313443,
+  "name": "USA: ABC 10 (KGTV) San Diego",
+  "epg": "abckgtv.us",
+  "source": "locals",
+  "source_id": "KGTV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393267,
+  "name": "USA: ABC 24 (KVUE) Austin",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KVUE-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393274,
+  "name": "USA: ABC 9 (WKBW) Buffalo",
+  "epg": "abcwkbw.us",
+  "source": "locals",
+  "source_id": "WKBW-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393276,
+  "name": "USA: ABC 9 (WSOC) Charlotte",
+  "epg": "abcwsoc.us",
+  "source": "locals",
+  "source_id": "WSOC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393239,
+  "name": "USA: ABC 16 (WAPT) Jackson",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WAPT-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393278,
+  "name": "USA: ABC 6 (WPVI) Philadelphia",
+  "epg": "abcwpvi.us",
+  "source": "locals",
+  "source_id": "WPVI-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393292,
+  "name": "USA: ABC 8 (WMTW) Portland",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WMTW-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393294,
+  "name": "USA: ABC 9 (WTVD) Raleigh",
+  "epg": "abc11wtvd.us",
+  "source": "locals",
+  "source_id": "WTVD-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393246,
+  "name": "USA: ABC 10 (KXTV) Sacramento",
+  "epg": "abckxtv.us",
+  "source": "locals",
+  "source_id": "KXTV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393240,
+  "name": "USA: ABC 7 (KGO) San Francisco",
+  "epg": "abckgo.us",
+  "source": "locals",
+  "source_id": "KGO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 393235,
+  "name": "USA: ABC 7 (WJLA) Washington",
+  "epg": "abcwjla.us",
+  "source": "locals",
+  "source_id": "WJLA-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 220919,
+  "name": "USA: ABC 9 (WTVC) Chattanooga",
+  "epg": "youtooamerica.us",
+  "source": "locals",
+  "source_id": "WTVC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756445,
+  "name": "USA: ABC 10 (WTEN) Albany",
+  "epg": "abc10wten.us",
+  "source": "locals",
+  "source_id": "WTEN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756446,
+  "name": "USA: ABC 11 (WHAS) Louisville",
+  "epg": "abc11whas.us",
+  "source": "locals",
+  "source_id": "WHAS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756432,
+  "name": "USA: ABC 2 (WSB) Atlanta",
+  "epg": "abcwsb.us",
+  "source": "locals",
+  "source_id": "WSB-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756447,
+  "name": "USA: ABC 24 (WATN) Memphis",
+  "epg": "abc24watn.us",
+  "source": "locals",
+  "source_id": "WATN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756453,
+  "name": "USA: ABC 24 (WJET) Erie",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WJET-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756454,
+  "name": "USA: ABC 25 (WOLO) Columbia",
+  "epg": "abckmiz.us",
+  "source": "locals",
+  "source_id": "WOLO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756443,
+  "name": "USA: ABC 4 (KTVX) Salt Lake City",
+  "epg": "abcktvx.us",
+  "source": "locals",
+  "source_id": "KTVX-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756448,
+  "name": "USA: ABC 4 (KXLY) Spokane",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KXLY-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756470,
+  "name": "USA: ABC 5 (KSTP) St. Paul",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSTP-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756462,
+  "name": "USA: ABC 5 (WEWS) Cleveland",
+  "epg": "abcwews.us",
+  "source": "locals",
+  "source_id": "WEWS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756449,
+  "name": "USA: ABC 6 (WSYX) Columbus",
+  "epg": "abcwsyx.us",
+  "source": "locals",
+  "source_id": "WSYX-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756455,
+  "name": "USA: ABC 7 (KMGH) Denver",
+  "epg": "abc7kmghtv.us",
+  "source": "locals",
+  "source_id": "KMGH-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756450,
+  "name": "USA: ABC 8 (WCHS) Charleston",
+  "epg": "wchs.us",
+  "source": "locals",
+  "source_id": "WCHS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756451,
+  "name": "USA: ABC 8 (WRIC) Petersburg",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WRIC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756452,
+  "name": "USA: ABC 8 (WTNH) New Haven",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTNH-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756471,
+  "name": "USA: ABC 9 (WCPO) Cincinnati",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WCPO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 756440,
+  "name": "USA: ABC 9 (WFTV) Orlando",
+  "epg": "abcwftv.us",
+  "source": "locals",
+  "source_id": "WFTV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862296,
+  "name": "USA: ABC 12 (WCTI) New Bern NC",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WCTI-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862301,
+  "name": "USA: ABC 12 (WJRT) Flint MI",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WJRT-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862280,
+  "name": "USA: ABC 13 (KSFY) Sioux Falls SD",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSFY-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862330,
+  "name": "USA: ABC 13 (KTNV) Las Vegas NV",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTNV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862294,
+  "name": "USA: ABC 13 (WBKO) Bowling Green KY",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WBKO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862355,
+  "name": "USA: ABC 17 (KMIZ) Columbia MO",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KMIZ-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862337,
+  "name": "USA: ABC 2 (KATU) Portland OR",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KATU-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862293,
+  "name": "USA: ABC 2 (WBAY) Green Bay WI",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WBAY-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862300,
+  "name": "USA: ABC 20 (WICS) Springfield IL",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WICS-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862302,
+  "name": "USA: ABC 22 (WKEF) Dayton",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WKEF-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862325,
+  "name": "USA: ABC 23 (KERO) Bakersfield CA",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KERO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862289,
+  "name": "USA: ABC 25 (KXXV) Waco TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KXXV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862303,
+  "name": "USA: ABC 27 (WKOW) Madison",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WKOW-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862331,
+  "name": "USA: ABC 28 (KAMC) Lubbock TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KAMC-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862348,
+  "name": "USA: ABC 3 (KEYT) Santa Barbara CA",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KEYT-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862326,
+  "name": "USA: ABC 3 (KIII) Corpus Christi TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KIII-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862276,
+  "name": "USA: ABC 3 (KOTA) Rapid City SD",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOTA-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862297,
+  "name": "USA: ABC 3 (WEAR) Pensacola FL",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WEAR-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862312,
+  "name": "USA: ABC 3 (WSIL) Harrisburg",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WSIL-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862290,
+  "name": "USA: ABC 31 (WAAY) Huntsville AL",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WAAY-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862274,
+  "name": "USA: ABC 33 (KSPR) Springfield MO",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSPR-LD.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862317,
+  "name": "USA: ABC 36 (WTVQ) Lexington",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTVQ-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862345,
+  "name": "USA: ABC 42 (KESQ) Palm Springs CA",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KESQ-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862347,
+  "name": "USA: ABC 5 (KFBB) Great Falls MT",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KFBB-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862343,
+  "name": "USA: ABC 5 (KOCO) Oklahoma City",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOCO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862279,
+  "name": "USA: ABC 5 (KRGV) Weslaco TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KRGV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862275,
+  "name": "USA: ABC 5 (KSTP) Saint Paul MN",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KSTP-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862304,
+  "name": "USA: ABC 53 (WLAJ) Lansing",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WLAJ-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862338,
+  "name": "USA: ABC 7 (KATV) Little Rock AR",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KATV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862354,
+  "name": "USA: ABC 7 (KLTV) Tyler TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KLTV-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862356,
+  "name": "USA: ABC 7 (KOAT) Albuquerque NM",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOAT-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862277,
+  "name": "USA: ABC 7 (KRCR) Redding CA",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KRCR-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862286,
+  "name": "USA: ABC 7 (KVIA) El Paso TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KVIA-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862287,
+  "name": "USA: ABC 7 (KVII) Amarillo TX",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KVII-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862322,
+  "name": "USA: ABC 7 (WZVN) Fort Myers",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WZVN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862350,
+  "name": "USA: ABC 8 (KIFI) Idaho Falls ID",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KIFI-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862352,
+  "name": "USA: ABC 8 (KJCT) Grand Junction CO",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KJCT-LD.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862358,
+  "name": "USA: ABC 8 (KOLO) Reno NV",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KOLO-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862283,
+  "name": "USA: ABC 8 (KTUL) Tulsa OK",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KTUL-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862327,
+  "name": "USA: ABC 8 (WQAD) Davenport IA - DOWN",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WQAD-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862346,
+  "name": "USA: ABC 9 (KEZI) Eugene OR",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KEZI-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862349,
+  "name": "USA: ABC 9 (KGUN) Tucson AZ",
+  "epg": "",
+  "source": "locals",
+  "source_id": "KGUN-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862332,
+  "name": "USA: ABC 9 (WMUR) Manchester NH",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WMUR-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 862315,
+  "name": "USA: ABC 9 (WTVM) Columbus Georgia",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WTVM-DT.us_locals1",
+  "group": "nfl",
+  "note": "ABC, Monday Night Football"
+ },
+ {
+  "stream_id": 70394,
+  "name": "USA: ESPN 1",
+  "epg": "",
+  "source": "us2",
+  "source_id": "ESPN.HD.us2",
+  "group": "both",
+  "note": "bowls and Monday Night Football"
+ },
+ {
+  "stream_id": 116151,
+  "name": "Spt-VIP| Usa: ESPN 1",
+  "epg": "espn.us",
+  "source": "us2",
+  "source_id": "ESPN.HD.us2",
+  "group": "both",
+  "note": "Spt-VIP ESPN 1"
+ },
+ {
+  "stream_id": 70395,
+  "name": "USA: ESPN 2",
+  "epg": "",
+  "source": "us2",
+  "source_id": "ESPN2.HD.us2",
+  "group": "both",
+  "note": ""
+ },
+ {
+  "stream_id": 116152,
+  "name": "Spt-VIP| Usa: ESPN 2",
+  "epg": "espn2.us",
+  "source": "us2",
+  "source_id": "ESPN2.HD.us2",
+  "group": "both",
+  "note": "Spt-VIP ESPN 2"
+ },
+ {
+  "stream_id": 90153,
+  "name": "USA: ESPN U HD",
+  "epg": "espnu.us",
+  "source": "us2",
+  "source_id": "ESPNU.HD.us2",
+  "group": "college",
+  "note": ""
+ },
+ {
+  "stream_id": 90135,
+  "name": "USA: ESPN ACC Network HD",
+  "epg": "accnetwork.us",
+  "source": "us2",
+  "source_id": "ACC.Network.us2",
+  "group": "college",
+  "note": ""
+ },
+ {
+  "stream_id": 90127,
+  "name": "USA: SEC Network HD",
+  "epg": "secnetwork.us",
+  "source": "us2",
+  "source_id": "SEC.Network.HD.us2",
+  "group": "college",
+  "note": ""
+ },
+ {
+  "stream_id": 70443,
+  "name": "USA: Big Ten Network",
+  "epg": "bigtennetwork.us",
+  "source": "us2",
+  "source_id": "Big.Ten.Network.HD.us2",
+  "group": "college",
+  "note": ""
+ },
+ {
+  "stream_id": 70442,
+  "name": "USA: BTN",
+  "epg": "",
+  "source": "us2",
+  "source_id": "Big.Ten.Network.HD.us2",
+  "group": "college",
+  "note": "BTN"
+ },
+ {
+  "stream_id": 70380,
+  "name": "USA: CBS Sports Network",
+  "epg": "cbssportsnetworkusa.us",
+  "source": "us2",
+  "source_id": "CBS.Sports.Network.HD.us2",
+  "group": "college",
+  "note": ""
+ },
+ {
+  "stream_id": 90113,
+  "name": "Usa: CW HD",
+  "epg": "cw.us",
+  "source": "us2",
+  "source_id": "CW.us2",
+  "group": "college",
+  "note": "Holiday Bowl"
+ },
+ {
+  "stream_id": 314145,
+  "name": "USA: CW 11 WPIX NY",
+  "epg": "",
+  "source": "locals",
+  "source_id": "WPIX-DT.us_locals1",
+  "group": "college",
+  "note": "CW 11 Holiday Bowl"
+ }
+]

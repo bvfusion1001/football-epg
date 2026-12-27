@@ -1,0 +1,38 @@
+name: Refresh football guide
+
+on:
+  schedule:
+    # 11:15 UTC is 5:15 AM Central during standard time.
+    - cron: "15 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download free EPGShare sources
+        run: |
+          mkdir -p data
+          curl -fsSL --retry 3 -o data/epg_ripper_US_LOCALS1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz
+          curl -fsSL --retry 3 -o data/epg_ripper_US2.xml.gz https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+          curl -fsSL --retry 3 -o data/epg_ripper_CA2.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz
+
+      - name: Rebuild guide
+        run: python3 build_guide.py
+
+      - name: Commit if the guide changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add football.xml football.xml.gz
+          if git diff --cached --quiet; then
+            echo "Guide unchanged"
+          else
+            git commit -m "Refresh football guide"
+            git push
+          fi
